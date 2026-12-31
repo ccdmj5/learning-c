@@ -11,8 +11,7 @@ void string_function (char string[]) {
         current_char = string[i];
         string_reversed[(string_size - i) - 1] = current_char;	
     }
-    //printf("%s\n", string);
-    // printf("\n");
+
     printf("%s\n", string_reversed);
 
 }
